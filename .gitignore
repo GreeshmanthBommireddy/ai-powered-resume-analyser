@@ -18,11 +18,13 @@ lerna-debug.log\*
 
 # Local development
 
-\*.local
+*.local
 
 # Environment variables
 
 .env
+.env.*
+!.env.example
 
 # Editor directories and files
 

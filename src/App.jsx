@@ -85,7 +85,7 @@ function App() {
                 <polyline points="10,9 9,9 8,9"/>
               </svg>
             </div>
-            <h1>Resume Analyzer</h1>
+            <h1>Resume Analyzer and Job Matcher</h1>
           </div>
           
           <nav className="nav-tabs">
@@ -133,7 +133,7 @@ function App() {
       )}
 
       <footer className="app-footer">
-        <p>Powered by Google Gemini AI • Built with React</p>
+        <p>Built with React</p>
       </footer>
     </div>
   )
