@@ -1,9 +1,14 @@
 import { GoogleGenerativeAI } from '@google/generative-ai'
 
-// Using the new API key with gemini-2.5-flash model
-const API_KEY = 'AIzaSyDYag-yNkY3LT0U5GDNGce2viOnAncobN4';
-const genAI = new GoogleGenerativeAI(API_KEY)
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
 
+if (!API_KEY) {
+  console.error(
+    'Missing VITE_GEMINI_API_KEY environment variable. Please add it to your .env file.'
+  )
+}
+
+const genAI = new GoogleGenerativeAI(API_KEY || '')
 
 // Using gemini-2.5-flash (the correct model name for the newer API)
 export const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
